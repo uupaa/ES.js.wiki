@@ -1,5 +1,8 @@
 ## ES6 polyfill APIs
 
+ES6 オブジェクトは WebModule 名前空間に配置されています。  
+利用時は `window.WebModule.ES6.xxx` と記述してください。
+
 ```js
 var ES6 = {
     "Object": {
