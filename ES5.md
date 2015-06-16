@@ -1,5 +1,8 @@
 ## ES5 polyfill APIs
 
+ES5 オブジェクトは WebModule 名前空間に配置されています。  
+利用時は `window.WebModule.ES5.xxx` と記述してください。
+
 ```js
 var ES5 = {
     "Object": {
