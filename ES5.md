@@ -1,7 +1,9 @@
-## ES5 polyfill APIs
+## Namespace
 
-ES5 オブジェクトは WebModule 名前空間に配置されています。  
-利用時は `window.WebModule.ES5.xxx` と記述してください。
+ES5 オブジェクトは、WebModule 名前空間以下に配置(`GLOBAL.WebModule.ES5`)されています。  
+[GLOBAL 名前空間](https://github.com/uupaa/WebModule/wiki/WebModuleIdiom)に直接配置(`GLOBAL.ES5`)するには、ES5.js を読み込む前に [`WebModule.publish = true;`](https://github.com/uupaa/WebModule/wiki/WebModule.js) を実行してください。
+
+## ES5 polyfill APIs
 
 ```js
 var ES5 = {
