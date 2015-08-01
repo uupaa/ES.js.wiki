@@ -1,7 +1,9 @@
 ## Namespace
 
-ES7 オブジェクトは、WebModule 名前空間以下に配置(`GLOBAL.WebModule.ES7`)されています。  
-[GLOBAL 名前空間](https://github.com/uupaa/WebModule/wiki/WebModuleIdiom)に直接配置(`GLOBAL.ES7`)するには、ES7.js を読み込む前に [`WebModule.publish = true;`](https://github.com/uupaa/WebModule/wiki/WebModule.js) を実行してください。
+ES7 オブジェクトは、WebModule 名前空間以下に配置(`WebModule.ES7`)されています。  
+
+ES7.js を読み込む前に [`WebModule.publish = true;`](https://github.com/uupaa/WebModule/wiki/WebModule.js) を行うと、
+ES7 オブジェクトを [GLOBAL 名前空間以下に直接配置](https://github.com/uupaa/WebModule/wiki/WebModule.js#publish-to-global) できます。
 
 
 ## ES7 polyfill APIs
